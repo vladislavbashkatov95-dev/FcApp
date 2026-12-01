@@ -1,0 +1,14 @@
+[
+{
+  "directory": "F:/Android/FcApp/app/src/main/cpp/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\Llvm\\x64\\bin\\clang.exe -IF:/Android/FcApp/app/src/main/cpp/FcLibs -O0 -g -Xclang -gcodeview -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -msse4.1 -mavx2 -O3 -o CMakeFiles\\fcapp.dir\\src\\main.cpp.obj -c F:\\Android\\FcApp\\app\\src\\main\\cpp\\src\\main.cpp",
+  "file": "F:/Android/FcApp/app/src/main/cpp/src/main.cpp",
+  "output": "F:/Android/FcApp/app/src/main/cpp/build/CMakeFiles/fcapp.dir/src/main.cpp.obj"
+},
+{
+  "directory": "F:/Android/FcApp/app/src/main/cpp/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\Llvm\\x64\\bin\\clang.exe -IF:/Android/FcApp/app/src/main/cpp/FcLibs -IF:/Android/FcApp/app/src/main/cpp/FcLibs/FcWindow/FcPlatform -IF:/Android/FcApp/app/src/main/cpp/FcLibs/FcUI -O0 -g -Xclang -gcodeview -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o FcLibs\\CMakeFiles\\FcLibs.dir\\FcLibs\\FcLibs.cpp.obj -c F:\\Android\\FcApp\\app\\src\\main\\cpp\\FcLibs\\FcLibs\\FcLibs.cpp",
+  "file": "F:/Android/FcApp/app/src/main/cpp/FcLibs/FcLibs/FcLibs.cpp",
+  "output": "F:/Android/FcApp/app/src/main/cpp/build/FcLibs/CMakeFiles/FcLibs.dir/FcLibs/FcLibs.cpp.obj"
+}
+]

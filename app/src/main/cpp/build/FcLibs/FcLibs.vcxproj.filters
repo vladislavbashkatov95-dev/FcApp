@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcLibs\FcLibs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcAudio.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcBot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcColor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcFile.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcFont.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcGame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcImage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcLib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcLibs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcMath.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcMemory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcNN.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcThread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcUI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\FcWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\Android\FcApp\app\src\main\cpp\FcLibs\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{DC5FDB75-1887-3366-89DB-64B9D53C3EEC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{5AA4311C-8BD5-37F4-AE65-6D32963C151C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

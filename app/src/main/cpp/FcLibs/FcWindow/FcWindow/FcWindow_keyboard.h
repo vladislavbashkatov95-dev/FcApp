@@ -1,0 +1,36 @@
+#ifndef __FCWINDOW_KEYBOARD_H__
+#define __FCWINDOW_KEYBOARD_H__
+
+#include "FcWindow_event.h"
+
+#if defined(_WIN32) || defined(_WIN64)
+
+#include <WinUser.h>
+
+#define FCWINDOW_KEYBOARD_PRESS     WM_KEYDOWN
+#define FCWINDOW_KEYBOARD_RELEASE   WM_KEYUP
+
+#elif defined(__gnu_linux__)
+
+#define FCWINDOW_KEYBOARD_PRESS     KeyPress
+#define FCWINDOW_KEYBOARD_RELEASE   KeyRelease
+
+#elif defined(__ANDROID__)
+#include <android/input.h>
+
+#define FCWINDOW_KEYBOARD_PRESS             _FCWINDOW_KEYBOARD_PRESS
+#define FCWINDOW_KEYBOARD_RELEASE           _FCWINDOW_KEYBOARD_RELEASE
+#define FCWINDOW_KEYBOARD_AUTO_REPEAT       _FCWINDOW_KEYBOARD_AUTO_REPEAT
+#define FCWINDOW_KEYBOARD_MODIFIER_SHIFT    _FCWINDOW_KEYBOARD_MODIFIER_SHIFT
+#define FCWINDOW_KEYBOARD_MODIFIER_CTRL     _FCWINDOW_KEYBOARD_MODIFIER_CTRL
+#define FCWINDOW_KEYBOARD_MODIFIER_ALT      _FCWINDOW_KEYBOARD_MODIFIER_ALT
+
+#else
+
+#error "System is not supported!"
+
+#endif
+
+
+
+#endif //__FCWINDOW_KEYBOARD_H__

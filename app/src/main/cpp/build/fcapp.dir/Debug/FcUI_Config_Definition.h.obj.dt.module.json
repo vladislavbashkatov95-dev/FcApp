@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "fcapp.dir\\Debug\\FcUI_Config_Definition.obj",
+            "outputs": [
+                "fcapp.dir\\Debug\\FcUI_Config_Definition.h.obj.dt.module.json",
+                "fcapp.dir\\Debug\\FcUI_Config_Definition.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

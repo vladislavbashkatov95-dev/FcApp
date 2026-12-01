@@ -1,0 +1,19 @@
+#ifndef _FCNN_ERROR_H_
+#define _FCNN_ERROR_H_
+
+
+typedef size_t FcError_t;
+
+enum {
+	FCNN_ERROR_NOERROR,
+#ifdef _FCLIBS_ERROR_NN
+	FCLIBS_ERROR_FCNN = _FCLIBS_ERROR_NN,
+#endif
+	FCNN_ERROR_PARAMETERS,
+	FCNN_ERROR_OOM,
+	FCNN_ERROR_FILE_NOT_FOUND
+};
+
+
+
+#endif //_FCNN_ERROR_H_

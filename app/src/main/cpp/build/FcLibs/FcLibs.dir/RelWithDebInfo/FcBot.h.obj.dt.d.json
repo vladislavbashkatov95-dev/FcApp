@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\android\\fcapp\\app\\src\\main\\cpp\\fclibs\\fcbot.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "f:\\android\\fcapp\\app\\src\\main\\cpp\\fclibs\\fcbot\\fcbot_error.h",
+            "f:\\android\\fcapp\\app\\src\\main\\cpp\\fclibs\\fcbot\\fcbot_minimax.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FcLibs.dir\\Debug\\FcLibs.obj",
+            "outputs": [
+                "FcLibs.dir\\Debug\\FcLibs.h.obj.dt.module.json",
+                "FcLibs.dir\\Debug\\FcLibs.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

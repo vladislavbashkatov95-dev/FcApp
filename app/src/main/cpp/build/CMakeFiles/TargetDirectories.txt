@@ -1,0 +1,6 @@
+F:/Android/FcApp/app/src/main/cpp/build/CMakeFiles/fcapp.dir
+F:/Android/FcApp/app/src/main/cpp/build/CMakeFiles/edit_cache.dir
+F:/Android/FcApp/app/src/main/cpp/build/CMakeFiles/rebuild_cache.dir
+F:/Android/FcApp/app/src/main/cpp/build/FcLibs/CMakeFiles/FcLibs.dir
+F:/Android/FcApp/app/src/main/cpp/build/FcLibs/CMakeFiles/edit_cache.dir
+F:/Android/FcApp/app/src/main/cpp/build/FcLibs/CMakeFiles/rebuild_cache.dir

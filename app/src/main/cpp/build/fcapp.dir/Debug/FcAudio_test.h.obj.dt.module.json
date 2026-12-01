@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "fcapp.dir\\Debug\\FcAudio_test.obj",
+            "outputs": [
+                "fcapp.dir\\Debug\\FcAudio_test.h.obj.dt.module.json",
+                "fcapp.dir\\Debug\\FcAudio_test.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

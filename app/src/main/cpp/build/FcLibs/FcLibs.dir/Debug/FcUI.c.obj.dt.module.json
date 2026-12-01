@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FcLibs.dir\\Debug\\FcUI.obj",
+            "outputs": [
+                "FcLibs.dir\\Debug\\FcUI.c.obj.dt.module.json",
+                "FcLibs.dir\\Debug\\FcUI.c.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

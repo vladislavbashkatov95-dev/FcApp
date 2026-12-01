@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "fcapp.dir\\Debug\\FcThread_Error.obj",
+            "outputs": [
+                "fcapp.dir\\Debug\\FcThread_Error.h.obj.dt.module.json",
+                "fcapp.dir\\Debug\\FcThread_Error.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

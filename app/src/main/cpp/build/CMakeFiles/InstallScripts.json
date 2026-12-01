@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/Android/FcApp/app/src/main/cpp/build/cmake_install.cmake",
+		"F:/Android/FcApp/app/src/main/cpp/build/FcLibs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

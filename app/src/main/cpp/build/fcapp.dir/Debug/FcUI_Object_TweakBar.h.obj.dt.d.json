@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "f:\\android\\fcapp\\app\\src\\main\\cpp\\fclibs\\fcui\\fcui_object\\fcui_object_tweakbar.h",
+        "ProvidedModule": "",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

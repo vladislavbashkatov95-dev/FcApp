@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FcLibs.dir\\RelWithDebInfo\\FcUI_View_Definition.obj",
+            "outputs": [
+                "FcLibs.dir\\RelWithDebInfo\\FcUI_View_Definition.h.obj.dt.module.json",
+                "FcLibs.dir\\RelWithDebInfo\\FcUI_View_Definition.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

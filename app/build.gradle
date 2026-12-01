@@ -1,0 +1,90 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.example.fcapp'
+    compileSdk 36
+    buildToolsVersion '36.1.0'
+    ndkVersion '28.2.13676358'
+
+    signingConfigs {
+        release {
+            /*
+            storeFile file("your_release_key.jks")
+            storePassword "..."
+            keyAlias "..."
+            keyPassword "..."
+            */
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.example.fcapp"
+        minSdk 30
+        targetSdk 37
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        externalNativeBuild {
+            cmake {
+                arguments "-DANDROID_STL=c++_static", "-DCMAKE_C_FLAGS=-std=c99 -O3"
+                cppFlags ""
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+
+            debuggable false
+            jniDebuggable false
+            renderscriptDebuggable false
+            zipAlignEnabled true
+
+            /* Привязываем ранее объявленную конфигурацию подписи */
+            signingConfig signingConfigs.release
+        }
+        debug {
+            debuggable true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    buildFeatures {
+        prefab true
+        viewBinding true
+    }
+
+    externalNativeBuild {
+        cmake {
+            path file('src/main/cpp/CMakeLists.txt')
+            version '3.22.1'
+        }
+    }
+
+    dependenciesInfo {
+        includeInApk true
+        includeInBundle true
+    }
+
+    compileSdkMinor 1
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.games.activity
+    implementation libs.material
+    testImplementation libs.junit
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+}

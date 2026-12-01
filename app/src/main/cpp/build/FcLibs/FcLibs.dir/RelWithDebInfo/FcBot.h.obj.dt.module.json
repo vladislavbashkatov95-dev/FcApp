@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FcLibs.dir\\RelWithDebInfo\\FcBot.obj",
+            "outputs": [
+                "FcLibs.dir\\RelWithDebInfo\\FcBot.h.obj.dt.module.json",
+                "FcLibs.dir\\RelWithDebInfo\\FcBot.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
